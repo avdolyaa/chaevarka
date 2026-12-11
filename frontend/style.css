@@ -99,7 +99,7 @@ header {
    title:   top=18px, full-width centered
    phone:   left=6.6%, bottom=0, w=28.4%, h=554px
    display: left=47.4%, top=77px, w=52.7%
-   label:   left=33%, top=420px, w=26%
+   label:   left=33%, bottom=32px, w=26%
    gradient:left=46.7%, top=189px, w=53.3%, h=366px */
 
 .control-section {
@@ -169,7 +169,7 @@ header {
 .control-app-label {
     position: absolute;
     left: 33%;
-    top: 550px;
+    bottom: 32px;
     width: 26%;
     z-index: 3;
     font-size: 32px; font-weight: 800;
@@ -898,7 +898,7 @@ footer { background: var(--footer-bg); padding: 44px 0; }
         background: linear-gradient(to bottom, transparent 50%, white 100%);
     }
     .control-app-label {
-        position: relative; top: auto; left: auto; width: auto; transform: none;
+        position: relative; top: auto; bottom: auto; left: auto; width: auto; transform: none;
         font-size: 20px; text-align: center; padding: 16px 20px 24px;
     }
 
